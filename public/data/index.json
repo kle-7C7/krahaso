@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T04:31:06.384Z",
+ "updatedAt": "2026-12-08T18:50:12.091Z",
  "stores": {
   "neptun": {
    "name": "Neptun",
@@ -26,7 +26,7 @@
   {
    "id": "tv",
    "label": "TVs",
-   "updatedAt": "2026-12-08T04:30:04.501Z",
+   "updatedAt": "2026-12-08T18:49:12.348Z",
    "products": 494
   }
  ]
